@@ -1,0 +1,47 @@
+/* src/FimJogoModal.css or GameOverModal.css */
+
+/* ... (your existing #modal-game-over, .modal-content-game-over, etc. styles) ... */
+
+.modal-footer-game-over {
+  display: flex; /* Enables flexbox */
+  justify-content: center; /* Centers the buttons horizontally if there's extra space */
+  align-items: center; /* Aligns buttons vertically if they have different heights */
+  gap: 15px; /* Adds space BETWEEN the buttons (modern CSS) */
+  padding-top: 15px;
+  margin-top: 10px;
+}
+
+.play-again-button {
+  background-color: #28a745; /* Green */
+  color: white;
+  border: none;
+  padding: 10px 20px; /* Adjusted padding slightly */
+  font-size: 1em;    /* Adjusted font size slightly */
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  order: 1; /* Default order, explicitly stated for clarity if needed */
+}
+
+.play-again-button:hover {
+  background-color: #218838;
+}
+
+/* Add styles for the menu button */
+.menu-button {
+  background-color: #007bff; /* Blue */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  order: 2; /* Default order, explicitly stated for clarity if needed */
+}
+
+.menu-button:hover {
+  background-color: #0056b3;
+}
+
+/* ... (your existing .modal-close-button-game-over styles) ... */

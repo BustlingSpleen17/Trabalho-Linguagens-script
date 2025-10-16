@@ -1,0 +1,77 @@
+/* Styles for the <dialog> element */
+#modal-creditos {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0; /* Remove default dialog padding if you manage it with inner div */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  min-width: 300px;
+  max-width: 500px;
+}
+
+/* This is for the backdrop when the dialog is shown modally */
+#modal-creditos::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal-estilos-creditos {
+  padding: 20px 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header-creditos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.modal-header-creditos h2 {
+  margin: 0;
+  font-size: 1.5em;
+}
+
+.modal-close-button-creditos {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #888;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.modal-close-button-creditos:hover {
+  color: #333;
+}
+
+.modal-info-creditos p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.modal-footer-creditos {
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.modal-footer-creditos button {
+  padding: 8px 15px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.modal-footer-creditos button:hover {
+  background-color: #5a6268;
+}
+
+.modal-footer-creditos em {
+  font-size: 0.9em;
+  color: #555;
+}
